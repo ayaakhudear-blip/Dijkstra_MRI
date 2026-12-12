@@ -24,3 +24,8 @@ After PASS, send the full experiment's Results/<timestamp>/Stage3_All_Evidence.z
 - Stage3/parallel.py distributes whole images across processes. A lock protects aggregate counters. The parent writes the CSV.
 - Stage3/benchmark.py measures process wall time including startup, file operations and internal checks. External comparisons are excluded. Speedup uses the measured mean sequential time for the same input. Efficiency is speedup divided by process count, expressed as a percentage.
 - run_stage3.py coordinates sampling, timing, validation and evidence packaging. Output agreement checks implementation consistency only.
+
+## Dataset
+- This project uses the Brain MRI Segmentation (LGG) dataset by Mateusz Buda, available on Kaggle.
+https://www.kaggle.com/datasets/mateuszbuda/lgg-mri-segmentation
+- After downloading, extract the dataset and place the kaggle_3m folder in the project root directory, alongside run_stage3.py.
